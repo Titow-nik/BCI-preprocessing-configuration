@@ -29,13 +29,16 @@ and evaluate its contribution within each decoding method.
   configuration.
 
 ## Repository structure
-├── run_analysis.py # full experiment: 109 subjects x 4 configs x 6 pipelines
-├── make_tables.py # reproduces ALL tables and statistics of the paper
-├── requirements.txt # pinned dependencies
+├── paper1/
+│   ├── run_analysis.py
+│   ├── make_tables.py
+│   └── data/
+│       └── methods_comparison_full.csv
+├── requirements.txt
 ├── README.md
 ├── LICENSE
-└── data/
-└── methods_comparison_full.csv # 2616 rows = 109 x 4 x 6 (main results)
+├── CITATION.cff
+└── .gitignore
 
 
 ## Data
@@ -97,15 +100,15 @@ pip install -r requirements.txt
 
 ## Usage
 1. Run the full experiment
-python run_analysis.py
+python paper1/run_analysis.py
 Results are appended to data/results_all.csv after each subject.
 Resume support: already computed (subject, method) pairs are skipped,
 so an interrupted run continues from where it stopped.
-Run a subset of pipelines: python run_analysis.py --methods ts_lda mdm
-Start from scratch: python run_analysis.py --clean
+Run a subset of pipelines: python paper1/run_analysis.py --methods ts_lda mdm
+Start from scratch: python paper1/run_analysis.py --clean
 
 2. Reproduce all paper statistics
-python make_tables.py
+python paper1/make_tables.py
 Prints: overall means, configuration × method matrix, Table 2 (method
 comparison on cfg2 with Wilcoxon p-values), Table 3 (Friedman configuration
 effect per method), and subject-specificity statistics (Section 3.1),
