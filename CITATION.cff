@@ -5,5 +5,6 @@ type: software
 authors:
   - family-names: Titow
     given-names: Nikita
+    affiliation: "Ufa State Petroleum Technological University"
     repository-code: "https://github.com/Titow-nik/BCI-preprocessing-configuration"
     orcid: https://orcid.org/0009-0000-1671-3943
