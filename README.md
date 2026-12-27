@@ -29,6 +29,7 @@ and evaluate its contribution within each decoding method.
   configuration.
 
 ## Repository structure
+```text
 ├── paper1/
 │   ├── run_analysis.py
 │   ├── make_tables.py
@@ -39,7 +40,7 @@ and evaluate its contribution within each decoding method.
 ├── LICENSE
 ├── CITATION.cff
 └── .gitignore
-
+```
 
 ## Data
 
