@@ -5,5 +5,5 @@ type: software
 authors:
     family-names: Titow
     given-names: Nikita
-repository-code: "https://github.com/Titow-nik/BCI-preprocessing-configuration"
-orcid: https://orcid.org/0009-0000-1671-3943
+    repository-code: "https://github.com/Titow-nik/BCI-preprocessing-configuration"
+    orcid: https://orcid.org/0009-0000-1671-3943
