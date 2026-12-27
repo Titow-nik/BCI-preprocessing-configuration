@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "Preprocessing configuration and method choice in motor-imagery BCI"
+message: "If you use this software, please cite the accompanying paper."
+type: software
+authors:
+  - family-names: Titow
+    given-names: Nikita
+repository-code: "https://github.com/<твой-ник>/<репо>"
