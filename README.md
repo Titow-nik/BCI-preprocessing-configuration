@@ -85,8 +85,8 @@ locally in `~/mne_data`.
 Requires Python 3.10+ (developed and tested on Python 3.14).
 
 ```bash
-git clone <your-repo-url>
-cd <repo-name>
+git clone <https://github.com/Titow-nik/BCI-preprocessing-configuration>
+cd <BCI-preprocessing-configuration>
 python -m venv .venv
 # Windows:
 .venv\Scripts\activate
